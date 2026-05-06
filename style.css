@@ -1,0 +1,350 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 55px;
+    width: 100%;
+    padding-left: 90px;
+    padding-right: 90px;
+
+}
+nav img{
+    height: 23px;
+}
+.p1{
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+span{
+    font-size: 18px;
+    align-items: center;
+    font-weight: 400;
+}
+p{
+    font-size: 13px;
+    font-weight: 400;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+#profil{
+    border: 1px solid black;
+    padding: 8px;
+    border-radius: 50px;
+    text-decoration: none;
+
+}
+section{
+    width: 100%;
+    position: relative;
+
+}
+section img{
+    width: 100%;
+}
+.content{
+    position: absolute;
+    top: 20%;
+    left: 8%;
+}
+h2{
+    font-size: 38px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+section p{
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    line-height: 25px;
+}
+section p:hover{
+    text-decoration: none;
+}
+
+section button{
+    color: white;
+    font-size: 17px;
+    padding: 9px 12px 9px 12px;
+    background-color:#0068b8;
+    border-radius: 3px;
+    border: none;
+}
+section button:hover{
+    background-color:rgb(13, 92, 157);
+}
+.container{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+.container .box{
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 10px;
+}
+.container .box img{
+height: 45px;
+}
+.container .box p{
+font-size: 16px;
+color: #0068b8;
+text-decoration: underline;
+}
+
+.container2{
+    height: 63%;
+    width: 100%;
+    padding-left: 90px;
+    padding-right: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+.container2 .box{
+    height: 100%;
+    width: 24%;
+    background-color: #ffffff;
+    box-shadow: 1px 0px 25px black ;
+}
+.container2 .box img{
+    width: 100%;
+    background-size: cover;
+}
+.container2 .box .boxcontent{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container2 .box .boxcontent h3{
+    font-size: 35px;
+    font-weight: 500;
+}
+.container2 .box .boxcontent p{
+    font-size: 16px;
+}
+.container2 .box .boxcontent p:hover{
+    text-decoration: none;
+}
+.container2 .box .boxcontent button{
+    width: fit-content;
+    color: white;
+    font-size: 17px;
+    padding: 9px 12px 9px 12px;
+    background-color:#0068b8;
+    border-radius: 3px;
+    border: none;
+}
+.container2 .box .boxcontent button:hover{
+    background-color:rgb(13, 92, 157);
+}
+.container2 .box .boxcontent .xbox{
+    margin-top: 90px;
+}
+.container2 .box .boxcontent .xbox2{
+    margin-top: 72px;
+}
+.container3{
+    height: 100%;
+    /* background-color: aqua; */
+    padding : 100px 90px 100px 90px;
+    position: relative;
+}
+.container3 img{
+    width: 100%;
+    background-size: cover;
+}
+.container3 .content2{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+}
+
+.container3 .content2 h2{
+    color: white;
+    font-size: 38px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container3 .content2 p{
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 20px;
+    padding-bottom: 23px;
+    line-height: 25px;
+}
+.container3 .content2 p:hover{
+    text-decoration: none;
+}
+
+.container3 .content2 button{
+    color: white;
+    font-size: 17px;
+    padding: 9px 12px 9px 12px;
+    background-color:#0068b8;
+    border-radius: 3px;
+    border: none;
+}
+.container3 .content2 button:hover{
+    background-color:rgb(13, 92, 157);
+}
+.container3 h2{
+    margin-top: 65px;
+    margin-bottom: 25px;
+}
+
+
+
+
+
+
+
+
+
+.container4{
+    height: 68%;
+    width: 100%;
+    padding-left: 90px;
+    padding-right: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+.container4 .box2{
+    height: 100%;
+    width: 24%;
+    background-color: #ffffff;
+    box-shadow: 1px 0px 25px black ;
+}
+.container4 .box2 img{
+    width: 100%;
+    background-size: cover;
+}
+.container4 .box2 .boxcontent2{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container4 .box2 .boxcontent2 h3{
+    font-size: 35px;
+    font-weight: 500;
+    padding-top: 0%;
+}
+.container4 .box2 .boxcontent2 p{
+    font-size: 16px;
+}
+.container4 .box2 .boxcontent2 p:hover{
+    text-decoration: none;
+}
+.container4 .box2 .boxcontent2 button{
+    width: fit-content;
+    color: white;
+    font-size: 17px;
+    padding: 9px 12px 9px 12px;
+    background-color:#0068b8;
+    border-radius: 3px;
+    border: none;
+}
+.container4 .box2 .boxcontent2 button:hover{
+    background-color:rgb(13, 92, 157);
+}
+.container4 .box2 .boxcontent2 .AI{
+    margin-top: 90px;
+}
+.container4 .box2 .boxcontent2 .AI2{
+    margin-top: 72px;
+}
+
+
+
+
+.container4 .box2 .boxcontent2  .newbutt{
+    width: fit-content;
+    color: white;
+    font-size: 17px;
+    gap: 0;
+    padding: 9px 12px 9px 12px;
+    background-color: darkgoldenrod;
+    border-radius: 3px;
+    border: none; 
+    /* margin-top: 20px;   */
+}
+
+.social{
+    height: 15%;
+    width: 100%;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    padding-left: 90px;
+    display: flex;
+    align-items: center;
+}
+.social h3{
+    font-size: 18px;
+    font-weight: 400;
+    margin-right: 20px;
+    text-transform: capitalize;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.social .icons{
+    font-size: 27px;
+    display: flex;
+    gap: 20px;
+    
+}
+footer{
+    height: 60%;
+    width: 100%;
+    background-color: #f2f2f2;
+    padding-left: 90px;
+    padding-right: 90px;
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .textbox{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+footer .textbox h3{
+    font-size: 16px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #61666a;
+    font-weight: 500;
+}
+footer .textbox small{
+    font-size: 13px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #61666a;
+
+}
